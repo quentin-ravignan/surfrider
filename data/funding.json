@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T16:37:24Z",
+ "updated": "2026-11-28T15:29:25Z",
  "items": [
   {
    "id": "gn-caa9823bcee5",
@@ -130,6 +130,20 @@
    "eligibility": "",
    "score": 8,
    "first_seen": "2026-11-26"
+  },
+  {
+   "id": "fn-13001f01ed9f",
+   "title": "Who Funds Maternal Health in Nigeria? 6 Foundations for Community Health NGOs to Research",
+   "funder": "",
+   "source": "fundsforNGOs",
+   "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/who-funds-maternal-health-in-nigeria-6-foundations-for-community-health-ngos-to-research/",
+   "region": "International",
+   "amount": "",
+   "deadline": null,
+   "summary": "Six Foundations Supporting Maternal Health in Nigeria for Community NGOs In exploring the funding landscape for maternal health initiatives in Nigeria, it is essential to consider various sources of support available to community health NGOs. A related article that may provide valuable insights is titled “Fisher-Led Aquatic Trash Prevention and Abatement in Urban Inland Disadvantaged... [Read More",
+   "eligibility": "",
+   "score": 8,
+   "first_seen": "2026-11-28"
   },
   {
    "id": "eu-HORIZON-MISS-2027-03-OCEAN-04",
@@ -856,9 +870,9 @@
    "region": "",
    "amount": "",
    "deadline": null,
-   "summary": "Article du 2026-10-04 (Outre-mer La 1ère) annonçant un appel ou un financement.",
+   "summary": "Article du 2026-10-05 (Outre-mer La 1ère) annonçant un appel ou un financement.",
    "eligibility": "",
-   "published": "2026-10-04",
+   "published": "2026-10-05",
    "score": 4,
    "first_seen": "2026-11-17"
   },
@@ -1071,6 +1085,21 @@
    "published": "2026-11-26",
    "score": 4,
    "first_seen": "2026-11-26"
+  },
+  {
+   "id": "gn-6941b73f2ca3",
+   "title": "Your Coast – Explore, Enjoy, Protect campaign and call for evidence launches",
+   "funder": "GOV.UK",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEU0LTM2aGEyOEhrZ3Q3LTI0UE1XNTdRYWxoNGFnbWlfNTRBMDVPaHVNa2lSVGh2MWt5emNYdzRiTUtaZlR0cXl1WXlfQ1RRV3NtOURZVDBtX3p3Sk1IRWRTMHBQUTdSSk5pbWcydWtCWFBlajBZSXIxQ3lDcUZFNkh0QXcyTzhsN1hrSlBVSUFEQmtUd21WV1BRNG9USFMtSS1YczVvcDVKcWM?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-09-30 (GOV.UK) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-09-30",
+   "score": 4,
+   "first_seen": "2026-11-28"
   },
   {
    "id": "gg-364155",
