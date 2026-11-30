@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:30:53Z",
+ "updated": "2026-11-30T19:06:22Z",
  "items": [
   {
    "id": "gn-caa9823bcee5",
@@ -31,6 +31,20 @@
    "first_seen": "2026-11-23"
   },
   {
+   "id": "fn-99309499c79f",
+   "title": "5 Foundations Behind Coastal Conservation Grants in Chile and the Projects They Backed",
+   "funder": "",
+   "source": "fundsforNGOs",
+   "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/5-foundations-behind-coastal-conservation-grants-in-chile-and-the-projects-they-backed/",
+   "region": "International",
+   "amount": "",
+   "deadline": null,
+   "summary": "The David and Lucile Packard Foundation: A Long-Term Commitment to Chile’s Coastal Health The David and Lucile Packard Foundation, based in Los Altos, California, has a significant and sustained interest in supporting marine conservation efforts globally, with Chile being a key focus. Since 2008, the foundation has directed substantial financial resources towards safeguarding Chile’s rich... [Read",
+   "eligibility": "",
+   "score": 9,
+   "first_seen": "2026-11-30"
+  },
+  {
    "id": "fn-b19f6218f253",
    "title": "Open Call: Humboldt Residency Programme",
    "funder": "",
@@ -43,6 +57,20 @@
    "eligibility": "",
    "score": 8,
    "first_seen": "2026-11-17"
+  },
+  {
+   "id": "fn-a341693141d5",
+   "title": "Apply Now: Community Water Development Fund in Ireland",
+   "funder": "",
+   "source": "fundsforNGOs",
+   "url": "https://www2.fundsforngos.org/fellowships/apply-now-community-water-development-fund-in-ireland/",
+   "region": "International",
+   "amount": "",
+   "deadline": "2027-01-18",
+   "summary": "The Community Water Development Fund 2027, provided by the Department of Housing, Local Government and Heritage and managed by the River Basin Management Service, is now open for applications. This initiative supports community groups in enhancing the quality of local water bodies, including streams, rivers, lakes, and coastal areas. The application deadline is 11:30 pm on 18 January 2027. The pos",
+   "eligibility": "",
+   "score": 8,
+   "first_seen": "2026-11-30"
   },
   {
    "id": "eu-HORIZON-NATURE-2027-04-01",
@@ -232,6 +260,21 @@
    "published": "2026-09-29",
    "score": 7,
    "first_seen": "2026-11-24"
+  },
+  {
+   "id": "gn-ff065435cd49",
+   "title": "Lutte contre les captures de dauphins : un nouvel appel à projets ouvert à l’international doté d’un million d’euros",
+   "funder": "Le marin",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQLXZXRzhEWmVZQmhVU3cteTk4cXdqME0xdzBDdml1a3JxRkJNOGx4dURhTVM3RThleTZEVFBDWTJRNFItNVJVY2o2bjRRNDhMYXRCZnVIcmp2bk5MNzM0MXVDN1Z5Wk5SbldXaW9IQWRxWmFKRzdsbkpTTFFSbXpmdXZwcm1lZTFmUjFwT0p1Zl81LXF1T1FORkNCcWxzX3k5VnVCU0s0SGVoc09iVV92OUFmbEphTDhPOTNpNldSb01Edm5sc2FwYnVDenpFejUtQnpicXZna2FqVXBRTFdzYWxiTV8yeHk2X1dJWkw2aUFLVTNYR3gyZll1RlVGODIyTUl1N2RLNGZHaHFOZXRmR01XMW8?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-11-16 (Le marin) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-11-16",
+   "score": 7,
+   "first_seen": "2026-11-30"
   },
   {
    "id": "eu-HORIZON-MISS-2024-OCEAN-02-01",
@@ -805,6 +848,21 @@
    "first_seen": "2026-11-29"
   },
   {
+   "id": "gn-2587d8160e31",
+   "title": "UK Marine Management Organisation Opens Call for Evidence on Marine Non-Licensable Activities",
+   "funder": "CASRAI",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWjVTdEo3Mlh1VlZqUzRHYi14UXp2T3dsYnY3bEF0WWFxVUNDRjJQV0Y0UXh2TWxiazJYcGlUSEU4d0tfMkRGOEwwZjVJbTJaZDhZcUZRZHFjdGQycTZla3JHSGVoeU5aQTR0aHRmTE5YNl9pTjZWeHd0dlJGaUpTNHVJV09fWUV6LWFZQWxsWEd5a0k3Y3dyMjhQblFvT3JmaVlvM1NSYm5TNUZ3Vi1QVzFn?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-11-29 (CASRAI) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-11-29",
+   "score": 5,
+   "first_seen": "2026-11-30"
+  },
+  {
    "id": "eu-EMFAF-2027-PIA-ScientificAdviceFisheries",
    "title": "Improving scientific knowledge to strengthen the science-basis of management decisions under the CFP",
    "funder": "Commission européenne",
@@ -1130,6 +1188,21 @@
    "published": "2026-10-16",
    "score": 4,
    "first_seen": "2026-11-29"
+  },
+  {
+   "id": "gn-16644e434a1d",
+   "title": "5 Foundations Behind Coastal Conservation Grants in Chile and the Projects They Backed",
+   "funder": "fundsforNGOs",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVU0wR3dSaFEwak1LWDRQNFBoVllveTIzRHJXUndLaWNnQ3ExemJpc0NYMHBVRWxmakJPeDRXRnFwX1h4djctNy1GWG0xLUphOTZMRTUtZDFCMmdOblBXZUd5amFzbVNDeW9SU1Myb0d1YXk1dWtCVGVIQkk5YTJYc3FhSEloeXpsMWtNNFFkYXVnWS1rTF9CSkh2cGJTVnRmOTlKTGYxV2g1dkEyaGR3Vm1paTJTNTNvMXZ3QlR2TGQ1YlFEazY2WHp3d01QdEhGb25adEh6aWZpNTFkeEdVdWJzNlZVaHRPX1HSAe8BQVVfeXFMT0FoUXpVcHR0bEZQazFmWXdjYlJ1eW5HZDNtd0k0S0FEeERzNmtkUzh3enlrVVJUcEtreExQQUg1X3p5aWlnQVdiT1BFcUthWHpPWllDaVFNMEEyOXpEWHhieUt2YW9Xd05qa19McTZuX3R1cFZlam5TRk1GTDl4ckN1THdReTFmNXlWRjRTcTQtVWc5d0xDSlZOWDd1TmpVUnF3RUZhWEZzNXotcThSSXRlWXFBY2JwVDQxYUJEOHRCTXpLWlBKcFh0T2VCNENzdm9pNUt5X3hKdXVER19pcVhLeWhzeS1mT2pwVng3NVE?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-11-30 (fundsforNGOs) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-11-30",
+   "score": 4,
+   "first_seen": "2026-11-30"
   },
   {
    "id": "gg-364301",
