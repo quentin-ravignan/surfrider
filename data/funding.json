@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:06:22Z",
+ "updated": "2026-12-02T02:17:50Z",
  "items": [
   {
    "id": "gn-caa9823bcee5",
@@ -943,9 +943,9 @@
    "region": "",
    "amount": "",
    "deadline": null,
-   "summary": "Article du 2026-10-05 (Outre-mer La 1ère) annonçant un appel ou un financement.",
+   "summary": "Article du 2026-10-04 (Outre-mer La 1ère) annonçant un appel ou un financement.",
    "eligibility": "",
-   "published": "2026-10-05",
+   "published": "2026-10-04",
    "score": 4,
    "first_seen": "2026-11-17"
   },
@@ -1203,6 +1203,21 @@
    "published": "2026-11-30",
    "score": 4,
    "first_seen": "2026-11-30"
+  },
+  {
+   "id": "gn-6aafebeceb71",
+   "title": "Sercus : la commune lance l’appel à projets pour trouver le futur exploitant de l’estaminet le Saint-Erasme",
+   "funder": "Nord Littoral",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNjJleDBaQkdCZng5WmcwTGYzMzdQV0thLWNpdnZibHFtVjUyY3FMckZTWmlPNEdyX2FUZFlvc3Z1WHM0X3FFenkzYnZ1cUMxTm5qbUZFQnhQMnpYTnVYQjRrSkhFZmZqeE53RlYxY2JWeDdNM0hKX01PS2pfbVQ0UFZUR0xtV1dGQXdvdUJ5c0tJVFN6Y0F5bmdQNEdzTVlBRmNQYk5QLUl0QUNqT09TVks2S0F1Rm1IeUo0Z0M1V3FocGR4TmFHSWc4Yw?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-12-01 (Nord Littoral) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-12-01",
+   "score": 4,
+   "first_seen": "2026-12-02"
   },
   {
    "id": "gg-364301",
