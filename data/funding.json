@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:17:50Z",
+ "updated": "2026-12-03T07:10:43Z",
  "items": [
   {
    "id": "gn-caa9823bcee5",
@@ -172,6 +172,20 @@
    "eligibility": "",
    "score": 8,
    "first_seen": "2026-11-28"
+  },
+  {
+   "id": "fn-74c0b7200c5b",
+   "title": "Apply for High-Reward Call for Transformative Coral Research",
+   "funder": "",
+   "source": "fundsforNGOs",
+   "url": "https://www2.fundsforngos.org/fellowships/apply-for-high-reward-call-for-transformative-coral-research/",
+   "region": "International",
+   "amount": "USD 600,000",
+   "deadline": "2027-02-01",
+   "summary": "The G20 Coral Research & Development Accelerator Platform (CORDAP) is inviting proposals for its High-Reward Call, aimed at supporting innovative and high-risk research projects that have the potential to significantly advance the protection and restoration of coral reefs. Selected projects can receive up to USD 600,000 for initial testing over 12 to 18 months. The submission deadline is 1 Februar",
+   "eligibility": "",
+   "score": 7,
+   "first_seen": "2026-12-03"
   },
   {
    "id": "eu-HORIZON-MISS-2027-03-OCEAN-04",
@@ -1220,6 +1234,21 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "gn-4e75810ed55f",
+   "title": "Eolien en mer : ce qui pourrait faire trébucher le dernier appel d’offres de l'ère Macron",
+   "funder": "La Tribune",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOY2tsX1ZHNVdFcHQ1S2xwUFdRSDFCTjJEZEg1aDhBZkh1LTl3b2owLW9RX2lQYmVEQmhkVW9rREt3WUNCaTBmVDR0RVQxME1ESUJVU2drYnYwaWtLQ0ExZHdrdHBuTGo2cUI3V3BwQWJ4WTNaZHF3d3B1ejZRVTRLLVd1MlNrdEpVUTdMeEp6cFBPY0VyNmJZbEFWUVREOVhtS2cxQmlVYXEzY3pKcURzWFNvN215OUNrcVlyNkRMUnJHTUl3bFdQZzJOSU8zbG96cGxzMThCSmJMZ1RsalRUaDFQSUhVRlVtR3hoSm5FcFRqM1ROVE1jZWloZWNTVlFCQzNvMHppTQ?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-10-12 (La Tribune) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-10-12",
+   "score": 4,
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "gg-364301",
    "title": "Food for Peace International Food Relief Partnership Shelf-Stable Food Commodity Production, Packaging, and Stockpiling",
    "funder": "Foreign Agricultural Service",
@@ -1509,6 +1538,51 @@
    "published": "2026-11-25",
    "score": 3,
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "gn-535bc8c12905",
+   "title": "US$29.2 million grant to strengthen management of six Southern African conservation areas",
+   "funder": "Getaway Magazine",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVXZ1TEJVQ3JZQjdYQkNLTUx3QjR6YWNsVFM4cWtreDZ2eENzdDd3ZFVxZUhuLVZRakVHNVJmWDlvS1NyWkhuWThoNDN1d1NOeEllVFcyMTZXZEJvYWRINTE0Zl9abVlnd095NVNBWXVpZzBmWHBBVjZBbG9LajZmYzlPVVRYVFhsUDdIckcwaWt0aHRaTkZqZmxneGVxVl8zQ3h0cGhxUjZKOFNnUzZXY2JiNmxkVG9tZFIwUw?oc=5",
+   "region": "",
+   "amount": "US$29.2 million",
+   "deadline": null,
+   "summary": "Article du 2026-12-02 (Getaway Magazine) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-12-02",
+   "score": 3,
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "gn-c737efe75db6",
+   "title": "South Africa opens grant window for JET agriculture projects in coal affected communities",
+   "funder": "Green Building Africa",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWGp3QnpRWFZuQjUwdmZna3ppMFlsd0l6LXYxVkNrOFdiWmZ4MHBIZ2ZoLXJmLUZTWXRFaUhuU0k1MnJWdTdfZTI5UFlPZ3Y5LVJELXJFTjNKOS00TnkxTi1ZY0tkQ0tSblNIRVg1aEtCbVBaNGdyMEUxYkhTc3JHaGdyZTFCVnMtNmRDclhTQnE0YUJYVUE4bFh6U0tWazFTX0RqeU16TkxFLUR4TzJ2QVVzdlEyNFRpN1FrRnNTLWwyaHJMZ053?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-10-10 (Green Building Africa) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-10-10",
+   "score": 3,
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "gn-c359b8535d76",
+   "title": "Chowdeck Raises $21 Million Series B Funding, Plans Expansion Beyond W/Africa",
+   "funder": "Techeconomy",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RV2lyTU1qYUNHQnR5aGp1UVo0YnppYW91WnJINTZQS215SG9EUDBwZGd3U2cxZkhPeUd3UWJVeXZGRFdZdE1CWW5ZZGRaNmxsYkN1VlEzbzdkODNWM3VuQjQtc2pVeVV6OC1SZkRydV9MUDZp?oc=5",
+   "region": "",
+   "amount": "$21 Million",
+   "deadline": null,
+   "summary": "Article du 2026-12-01 (Techeconomy) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-12-01",
+   "score": 3,
+   "first_seen": "2026-12-03"
   }
  ]
 }
