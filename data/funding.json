@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:34:47Z",
+ "updated": "2026-12-06T15:37:39Z",
  "items": [
   {
    "id": "gn-caa9823bcee5",
@@ -124,9 +124,9 @@
    "region": "",
    "amount": "£5,000",
    "deadline": null,
-   "summary": "Article du 2026-11-09 (Global South Opportunities) annonçant un appel ou un financement.",
+   "summary": "Article du 2026-11-02 (Global South Opportunities) annonçant un appel ou un financement.",
    "eligibility": "",
-   "published": "2026-11-09",
+   "published": "2026-11-02",
    "score": 8,
    "first_seen": "2026-11-17"
   },
@@ -1443,9 +1443,9 @@
    "region": "",
    "amount": "$60,000",
    "deadline": null,
-   "summary": "Article du 2026-11-11 (Global South Opportunities) annonçant un appel ou un financement.",
+   "summary": "Article du 2026-11-27 (Global South Opportunities) annonçant un appel ou un financement.",
    "eligibility": "",
-   "published": "2026-11-11",
+   "published": "2026-11-27",
    "score": 3,
    "first_seen": "2026-11-17"
   },
@@ -1628,6 +1628,21 @@
    "published": "2026-12-01",
    "score": 3,
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "gn-3b04f1cf8f59",
+   "title": "South Africa fuel levy reduction: Online gambling tax, srd grant and oda key highlights from SA finance minister Enoch Godongwana mid term budget speech",
+   "funder": "BBC",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mSk03T01JODNCT0pMLVZxODhPd3h0eXBBU0tNSUMyUmhERFBFaDctVk5CbHBiUWc0eGRKdFVhRWgxWEJlVGxJYk9tSTdfMEtmVjdKM2ZEeTRhR3lrTlHSAWNBVV95cUxPQXdkQk56NDRHUEE3bzFSV3dwYWxnT3ZwY2lmWVpVN3FOc2ZfRm1QM3hyQmR2UzNudlczcUM4RVNwa1dUa3FxSE5wd0JlbXk1R1BlWkFncjRTcXFOVkxzNGxDamM?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-10-21 (BBC) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-10-21",
+   "score": 3,
+   "first_seen": "2026-12-06"
   }
  ]
 }
