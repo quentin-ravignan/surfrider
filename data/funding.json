@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:37:39Z",
+ "updated": "2026-12-07T19:11:30Z",
  "items": [
   {
    "id": "gn-caa9823bcee5",
@@ -172,6 +172,20 @@
    "eligibility": "",
    "score": 8,
    "first_seen": "2026-11-28"
+  },
+  {
+   "id": "fn-b0f0a9152cd1",
+   "title": "Apply Now for Minority Co-Production Grants",
+   "funder": "",
+   "source": "fundsforNGOs",
+   "url": "https://www2.fundsforngos.org/fellowships/apply-now-for-minority-co-production-grants/",
+   "region": "International",
+   "amount": "",
+   "deadline": null,
+   "summary": "The IDFA Bertha Fund (IBF) is a dedicated initiative supporting independent, author-driven documentary filmmaking in regions with limited access to funding and distribution. Offered by the International Documentary Film Festival Amsterdam (IDFA) in collaboration with the Bertha Foundation, the fund targets filmmakers across Africa, Asia, Eastern Europe, Latin America, the Caribbean, and Oceania. K",
+   "eligibility": "",
+   "score": 8,
+   "first_seen": "2026-12-07"
   },
   {
    "id": "fn-74c0b7200c5b",
@@ -907,6 +921,35 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "fn-a937e366cc7c",
+   "title": "Request for Applications: Galloper Wind Farm Fund (United Kingdom)",
+   "funder": "",
+   "source": "fundsforNGOs",
+   "url": "https://www2.fundsforngos.org/environment-2/request-for-applications-galloper-wind-farm-fund-united-kingdom/",
+   "region": "United Kingdom",
+   "amount": "",
+   "deadline": null,
+   "summary": "The Galloper Wind Farm Fund (GWFF) is dedicated to enhancing the Suffolk & Essex Coast & Heaths National Landscape. This fund, managed by Suffolk & Essex Coast & Heaths National Landscape on behalf of Galloper Wind Farm Ltd, encourages a wide range of community projects within a 5km radius of the Sizewell substation. Applications open in October 2026 and close on 19 May 2027, with project delivery",
+   "eligibility": "",
+   "score": 5,
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "gn-b74a38d398a9",
+   "title": "Niue Ocean Wide Trust wins 2026 Earthshot Prize",
+   "funder": "Oceanographic Magazine",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbG1XUzlFLWZQbXUzdi1qVmpTNV9XNnRESUlOTUY2aEZucktwb3pYMmpRR095ck1WelpGLUk3RkRTSEVIcEloWnZ1VF9qUEpVWWJYWnF5SEw1XzhaZDdkc3VidkY3MEdRb0xDWkVXaEtJcjR1Mnp5eVBaTzk4U2lHVnFKV0xYaHR1VThjTEl0ejI?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-11-18 (Oceanographic Magazine) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-11-18",
+   "score": 5,
+   "first_seen": "2026-12-07"
+  },
+  {
    "id": "eu-EMFAF-2027-PIA-ScientificAdviceFisheries",
    "title": "Improving scientific knowledge to strengthen the science-basis of management decisions under the CFP",
    "funder": "Commission européenne",
@@ -919,6 +962,20 @@
    "eligibility": "Consortium avec partenaires UE / pays associés : vérifier l'éligibilité des pays tiers",
    "score": 4,
    "first_seen": "2026-11-17"
+  },
+  {
+   "id": "gg-364351",
+   "title": "F27AS00018 Sea Duck Joint Venture FY27 Competitive Grants",
+   "funder": "Fish and Wildlife Service",
+   "source": "Grants.gov (États-Unis)",
+   "url": "https://www.grants.gov/search-results-detail/364351",
+   "region": "États-Unis",
+   "amount": "",
+   "deadline": "2027-03-13",
+   "summary": "F27AS00018",
+   "eligibility": "Souvent réservé aux organismes américains : vérifier l'éligibilité",
+   "score": 4,
+   "first_seen": "2026-12-07"
   },
   {
    "id": "eu-HORIZON-CL6-2027-01-CIRCBIO-03",
@@ -1221,13 +1278,13 @@
   {
    "id": "gn-c347483b759d",
    "title": "Call for Proposals: Mangroves and Blue Carbon Conservation Grant",
-   "funder": "fundsforNGOs",
+   "funder": "fundsforNGOs - Grants and Resources for Sustainability",
    "source": "Google Actualités",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMGdrNjc0QmxFQV9FeG5zNWluaU03M0NIaVMtUnNhZjRvTVd0eWhtWXU5U240MkxaMEJtVlNTTEZ5Z3pnSkZMVXBmTUR5MjRSRTVKcUdVbzBXNXM0Vk45RVRRQzRQS1QyeENGSkhYMXZUZ20zWnFUUG01LTFkdkkxM0xTUVktR1ZKeEMyUkN3b21oTVFfZlV1ZVdld1pVYzFzSTR6U1E4UWk5ZUZM0gGyAUFVX3lxTE9RX21WdVhlM3BFTWZITWEySjBsRmp2UTYxWXhmZklQUjFjdThuT0NteHJ3QmRSSWJSckRPU280X2l4TGpub2NnS3U2SDlvTnlvTGxXTmRpalpCc2ExTlc2LUdIdGZ0cVZPUXQ4emRna0wtbHhOelp6QUU4Y2ZZMnNqMmtRTnZnMVVHUzhydFB1Q083WDF0eXdyOFl1ZzZ5cFVfeVVZYlBFUWkza2J6UXpXcGc?oc=5",
    "region": "",
    "amount": "",
    "deadline": null,
-   "summary": "Article du 2026-10-16 (fundsforNGOs) annonçant un appel ou un financement.",
+   "summary": "Article du 2026-10-16 (fundsforNGOs - Grants and Resources for Sustainability) annonçant un appel ou un financement.",
    "eligibility": "",
    "published": "2026-10-16",
    "score": 4,
@@ -1643,6 +1700,21 @@
    "published": "2026-10-21",
    "score": 3,
    "first_seen": "2026-12-06"
+  },
+  {
+   "id": "gn-cd12b58482b2",
+   "title": "Jesse Reiblich joins international call for surf conservation – Rhody Today",
+   "funder": "The University of Rhode Island",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRzFYZHUwNHVjSThBWXdGbjJEUUFGZjUySjBHWU9XbHZkdkhRaW1RNDBxTlFKUE4xZ0RqanluRlFXcVhqMnQtRE4tdjlwV3ZDRHRjSzRqa20xNF8xSzE2SlhuWUN6ZjRXWTdMR1o5cG9ZOHdhR2Q0UUpXX1FRR0hBMnVOR3UyQUtIbXJlZi05SjZJc2ZJZ3BiSVQzQQ?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-12-07 (The University of Rhode Island) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-12-07",
+   "score": 3,
+   "first_seen": "2026-12-07"
   }
  ]
 }
