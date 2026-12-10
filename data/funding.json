@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-09T20:51:56Z",
+ "updated": "2026-12-10T22:35:13Z",
  "items": [
+  {
+   "id": "fn-957459caabb0",
+   "title": "Who Funds Pacific Island Communities Seeking Climate Justice?",
+   "funder": "",
+   "source": "fundsforNGOs",
+   "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/who-funds-pacific-island-communities-seeking-climate-justice/",
+   "region": "International",
+   "amount": "",
+   "deadline": null,
+   "summary": "Navigating the Landscape of Climate Justice Funding for Pacific Island Communities Pacific Island communities are on the frontline of the climate crisis, experiencing devastating impacts from rising sea levels, extreme weather, and ocean acidification. Their urgent calls for climate justice, which include demanding accountability and adequate financial support for adaptation, mitigation, and loss ",
+   "eligibility": "",
+   "score": 11,
+   "first_seen": "2026-12-10"
+  },
   {
    "id": "fn-4e7fef1f2c57",
    "title": "Apply for SEA BEYOND Multi-Partner Trust Fund Call for Community Projects",
@@ -138,9 +152,9 @@
    "region": "",
    "amount": "£5,000",
    "deadline": null,
-   "summary": "Article du 2026-11-02 (Global South Opportunities) annonçant un appel ou un financement.",
+   "summary": "Article du 2026-11-09 (Global South Opportunities) annonçant un appel ou un financement.",
    "eligibility": "",
-   "published": "2026-11-02",
+   "published": "2026-11-09",
    "score": 8,
    "first_seen": "2026-11-17"
   },
@@ -200,6 +214,21 @@
    "eligibility": "",
    "score": 8,
    "first_seen": "2026-12-07"
+  },
+  {
+   "id": "gn-4b803c1534bc",
+   "title": "Apply for Ocean Culture 2027 Storytelling Grants: Open Worldwide to Creatives Aged 18+, With Funding of £1,000, £3,000 and £5,000",
+   "funder": "Global South Opportunities",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRVk9RMjlERmQ5WUZqQXZGZzQxaTRKQlF3dGZ6clV0eVM0QWxNRHlVYkk2dnpkVzFGQmF4eXJ1clhha3Q1OENuTDNmYnJ5c05NajYtSnJ0dXBRVlo0T0tUYWRhcWJKejE1cUViQw?oc=5",
+   "region": "",
+   "amount": "£1,000,",
+   "deadline": null,
+   "summary": "Article du 2026-11-07 (Global South Opportunities) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-11-07",
+   "score": 8,
+   "first_seen": "2026-12-10"
   },
   {
    "id": "fn-74c0b7200c5b",
@@ -496,20 +525,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "gg-356605",
-   "title": "FY25 Long Range Broad Agency Announcement (BAA) for Navy and Marine Corps Science and Technology",
-   "funder": "Office of Naval Research",
-   "source": "Grants.gov (États-Unis)",
-   "url": "https://www.grants.gov/search-results-detail/356605",
-   "region": "États-Unis",
-   "amount": "",
-   "deadline": "2026-12-31",
-   "summary": "N0001425SB001",
-   "eligibility": "Souvent réservé aux organismes américains : vérifier l'éligibilité",
-   "score": 5,
-   "first_seen": "2026-11-17"
-  },
-  {
    "id": "eu-HORIZON-MISS-2024-OCEAN-IBA",
    "title": "EU Public Infrastructure for the European Digital Twin Ocean, phase 2",
    "funder": "Commission européenne",
@@ -576,6 +591,20 @@
    "deadline": "2027-03-04",
    "summary": "HORIZON-CL5-2027-01-D1-11 · HORIZON Programme Cofund Actions",
    "eligibility": "Consortium avec partenaires UE / pays associés : vérifier l'éligibilité des pays tiers",
+   "score": 5,
+   "first_seen": "2026-11-17"
+  },
+  {
+   "id": "gg-356605",
+   "title": "FY25 Long Range Broad Agency Announcement (BAA) for Navy and Marine Corps Science and Technology",
+   "funder": "Office of Naval Research",
+   "source": "Grants.gov (États-Unis)",
+   "url": "https://www.grants.gov/search-results-detail/356605",
+   "region": "États-Unis",
+   "amount": "",
+   "deadline": "2027-03-31",
+   "summary": "N0001425SB001",
+   "eligibility": "Souvent réservé aux organismes américains : vérifier l'éligibilité",
    "score": 5,
    "first_seen": "2026-11-17"
   },
@@ -1365,6 +1394,21 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "gn-4a135dd4f273",
+   "title": "Egypt faces $292 million biodiversity finance gap as it seeks new funding for nature conservation",
+   "funder": "Africa Sustainability Matters",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeHQ5SS1NTEEzeC1QSTBDYTBNYVVySmlfbDlDdmNfTzEtcm9jZ0tnNHAwV1ZtamlabnE3ZktHVlk4ek1Ld2RKWkFVdU1BNldyV2VwcUswYTkySUhqWXpHNFVpYWlhVTI2a0NfLVUzdDR2Q2h2T3R5SlMyR296MnRvSlFzLUE4b3hXQjVVZnE3X1NSaFdBYUUtaUZtc0Y1Y0dMdG5iOXpvVDd5b3NxRUZub2pvS3d2QXkwaURIVFdMNlk2OFAtbHltSjNFTkcwOEF2N2NJ?oc=5",
+   "region": "",
+   "amount": "$292 million",
+   "deadline": null,
+   "summary": "Article du 2026-11-09 (Africa Sustainability Matters) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-11-09",
+   "score": 4,
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "gg-364301",
    "title": "Food for Peace International Food Relief Partnership Shelf-Stable Food Commodity Production, Packaging, and Stockpiling",
    "funder": "Foreign Agricultural Service",
@@ -1514,9 +1558,9 @@
    "region": "",
    "amount": "$60,000",
    "deadline": null,
-   "summary": "Article du 2026-11-27 (Global South Opportunities) annonçant un appel ou un financement.",
+   "summary": "Article du 2026-11-23 (Global South Opportunities) annonçant un appel ou un financement.",
    "eligibility": "",
-   "published": "2026-11-27",
+   "published": "2026-11-23",
    "score": 3,
    "first_seen": "2026-11-17"
   },
@@ -1744,6 +1788,21 @@
    "published": "2026-12-07",
    "score": 3,
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "gn-70db6068ce4b",
+   "title": "World Maritime University PhD Fellowship 2026/2027 | Fully Funded",
+   "funder": "Global South Opportunities",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CejZGSTJSSldnTEg3Y1R2SFdYR29tWV90S2pjZEpTZE4tVzVqVDJrRFk1ZEhGc2daa3ZpU3FRTGpvVExUMFRjUmNpN29Lb2E0bkcyRDhfcEF0Y3pxWVRTcUdtNWwtVlBGYTN3WTI0U2hmRGlaaGc?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-11-14 (Global South Opportunities) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-11-14",
+   "score": 3,
+   "first_seen": "2026-12-10"
   }
  ]
 }
