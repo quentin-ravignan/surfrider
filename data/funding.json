@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:35:13Z",
+ "updated": "2026-12-11T23:24:35Z",
  "items": [
   {
    "id": "fn-957459caabb0",
@@ -497,13 +497,13 @@
   {
    "id": "gn-e80c9cbc70f5",
    "title": "Who Funds Community-Managed Marine Areas in Madagascar? 4 Conservation Funds to Explore",
-   "funder": "fundsforNGOs - Grants and Resources for Sustainability",
+   "funder": "fundsforNGOs",
    "source": "Google Actualités",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOTl1alRsSGFhYnVRQ3BqZXptZFc5REhKVkQ4dGF3RG5XSV95emNaU2tOR0ZjQnhRNFBtVTRmdTluck1hVmZ2TkduRHR5S2JOLWFwOXZwZmNlWTE1b3p5ejM3bGhpT3NtNUtBMm1lWGZmQ3dTUm1kR0FybFRPSlZTcTdlV3g4d013SUNXb0hEOF8xam9RMDMzbUpKX2Y2Q3BkOU9kM1RGcG5BT2JNR2J3VDUyXzlqLWlPV3hGYmRZSkJzcFloYTBjNVo1QTBXZWNMOWFCZGxtZTVkS1RLWmtYMEdNS2xBU1Z1dGfSAe8BQVVfeXFMTVpkWDRsY1pyYWZRSFhKOTZHbG1QSEJsLTRBbnRDN3o3cmhlWHYyYWRlVFk5U0RFNERjc09jSjJ1SldPM284blpjWDQzR2wyOTgtZ0doR0xPZVFkbnFHc01Kbk1oaHlfbFJsSVY3Uk9BLUF3RnVLdl9QcmtPcnNsVzVyN3k3Mmc3TVJfUW5KYWsxTTgza2d0dHJIZ2FwVFY5a1gwd0swYjZqR2RMd3BnUW1PbTh3Q0NZNGd2djRzRDRMZjZJSXFja0xQckprX0NnZ05leGUxblJIUW9zZkFTbGNVdVZ0bmotdmlxSnV5LVk?oc=5",
    "region": "",
    "amount": "",
    "deadline": null,
-   "summary": "Article du 2026-11-26 (fundsforNGOs - Grants and Resources for Sustainability) annonçant un appel ou un financement.",
+   "summary": "Article du 2026-11-26 (fundsforNGOs) annonçant un appel ou un financement.",
    "eligibility": "",
    "published": "2026-11-26",
    "score": 6,
@@ -1407,6 +1407,21 @@
    "published": "2026-11-09",
    "score": 4,
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "gn-5581b7f396f5",
+   "title": "Éolien en mer : alors que l’appel d’offres suit son cours, les doutes et les critiques sur le projet du parc à Oléron ressortent lors de la réunion publique à Rochefort",
+   "funder": "Sud Ouest",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQWVVic2NLd0hEalZURzlyeldycGRSdjBMcmVqTlEybkcwUUVXMlptMlhFYUxUUTZFU2lQQmhlVlpYaEt2VnBwU1JYWnJXN3dUbkdTS2E5ZnJQOWpLcl9XN0tEb21Ga1Rmcl9ycm5PTndNRURuSEJLSWRfM2ZTZjJab0JFcWo0N0Z6MWJhSDdscnRJVmJiVHY2M2w2eVkzWUhKLXlvc3h5QjVBaXFwUG84bFZJRU5TZmtZNHRtY3dyNHFQWnhQSWpRdXA0aF9ERGpVaVNaNVpzZmRuckpYdUt5TVVMVDVFM29jQVJDNno0TlB4d1dNVXhkTTRlcDMtNVZmNW45dWlvY3pmVlpYRlNiNW9vYllVdS1LcElJWXEwcnR5UlZfQW4tWW1MS1VzVTBtMlphMnJwZ2xpOEZkYTMtbTJKTQ?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-12-11 (Sud Ouest) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-12-11",
+   "score": 4,
+   "first_seen": "2026-12-11"
   },
   {
    "id": "gg-364301",
