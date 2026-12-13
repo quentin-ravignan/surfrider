@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:05:38Z",
+ "updated": "2026-12-13T21:28:49Z",
  "items": [
   {
    "id": "fn-957459caabb0",
@@ -523,6 +523,21 @@
    "published": "2026-11-26",
    "score": 6,
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "gn-59aa908f2df6",
+   "title": "This Dog Learned to Sniff Out a Slimy Marine Invader Called 'Sea Vomit'—a Skill That Earned Her the Animal of the Year Award",
+   "funder": "Smithsonian Magazine",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVHZnZlRYcUIyYWhJV09tTnU3Uk5IUGl3N0o3anV6WnJZSkluUWdQQkx2RXZxNlhIaEJYX25UQ0xHdGhjcUJkQkQ3a3FKTG81OEhTRlBQMEpXQjJUcnNfZ3hyTGhJNUZ2ZHRNbnBieUg0NGdiYlZpSXl6b1AwWmZTM3hrcHlhbktGd21hM3lhbXBBV3lRRmgxY3FJRElCZzNVODBzcFI5Z1VON3htS2gwbGtRbC1JWEJuSHVhQVFMclVpV3p3Z1JDbllxV0JZT2ZRcGVXR3pqMzVNWG1WMmxwQVh3clRUT0JHSkFUSHBja3I3cThLSUdkdUZ4WlYydVdFVHFZRm13?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-10-20 (Smithsonian Magazine) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-10-20",
+   "score": 6,
+   "first_seen": "2026-12-13"
   },
   {
    "id": "eu-HORIZON-MISS-2024-OCEAN-IBA",
