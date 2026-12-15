@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:28:49Z",
+ "updated": "2026-12-15T01:32:43Z",
  "items": [
   {
    "id": "fn-957459caabb0",
@@ -360,20 +360,6 @@
    "eligibility": "",
    "score": 7,
    "first_seen": "2026-12-04"
-  },
-  {
-   "id": "eu-HORIZON-MISS-2024-OCEAN-02-01",
-   "title": "Community-led actions to restore our ocean, seas and waters",
-   "funder": "Commission européenne",
-   "source": "Portail Funding & Tenders (UE)",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2024-OCEAN-02-01",
-   "region": "Union européenne",
-   "amount": "",
-   "deadline": "2026-12-11",
-   "summary": "HORIZON-MISS-2024-OCEAN-02-01",
-   "eligibility": "Consortium avec partenaires UE / pays associés : vérifier l'éligibilité des pays tiers",
-   "score": 6,
-   "first_seen": "2026-11-17"
   },
   {
    "id": "eu-HORIZON-MISS-2027-03-OCEAN-05",
@@ -1833,6 +1819,21 @@
    "published": "2026-11-14",
    "score": 3,
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "gn-020ef920eef6",
+   "title": "URI's Jesse Reiblich Joins International Call for Surf Conservation | Newswise",
+   "funder": "Newswise",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzhKdU9HSzdrV2hibGU3cktsZDh1SmVKMEQxdm1mLXp1TDBrTVA0LXZ5Uk4yb290ZGQxY3phZUxMeGM4bnhTWGxKN0dGcExiQU1UVDlpTDJhaUE0NVo1X1NZSVZIdUw0SS04YTE5THdjSzdqSTlHZG5vMUEtVXdmNm55WVVJdVlVR2ItZ3JvVmVkS1J3ejVQUF9TYmR0WEJPaGJ30gGjAUFVX3lxTE13OEp1T0dLN2tXaGJsZTdyS2xkOHVKZUowRDF2bWYtenVMMGtNUDQtdnlSTjJvb3RkZDFjemFlTEx4YzhueFNYbEo3R0ZwTGJBTVRUOWlMMmFpQTQ1WjVfU1lJVkh1TDRJLThhMTlMd2NLN2pJOUdkbm8xQS1Vd2Y2bnlZVUl1WVVHYi1ncm9WZWRLUnd6NVBQX1NiZHRYQk9oYnc?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-12-14 (Newswise) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-12-14",
+   "score": 3,
+   "first_seen": "2026-12-15"
   }
  ]
 }
