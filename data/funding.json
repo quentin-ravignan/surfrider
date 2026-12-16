@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:32:43Z",
+ "updated": "2026-12-16T02:17:32Z",
  "items": [
   {
    "id": "fn-957459caabb0",
@@ -360,6 +360,21 @@
    "eligibility": "",
    "score": 7,
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "gn-e40bf8aa26e7",
+   "title": "Pure Ocean Call for Projects 2027: Funding for Marine Research in France",
+   "funder": "fundsforNGOs - Grants and Resources for Sustainability",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVmhFTkNKQThXWFh1XzB2SGZ3U0otM0V1WXMxTXRrdGN5MlB2OFgwYWpvSFlzRWpabl9NblhvQXhpOHNSWTZMYmtQYnVIX0xtZ25US2gxd3dPY25QNTB1S3Jpbk83aEJIWTExTDRfcFhiNW84LVpQQzgxN1JIeHN6QUxacWQ5TXk3MXVjN3hScTl0UzZmZWFnOVRXdFIxUmhYaVdXOEJYVG45dnhVS2xKLWdrUdIBuAFBVV95cUxQTVNSNHoyRjUtanJfWnZ4V0pBNzdRcmFGLXZRUTloalpQRmprTFZVdGV0YmwtcE5TcE5ZcmRDMmtvZUlpbV9sTER6TW5EYUZZZGVuejRhalljMDRkbm03a2JxM3loekFMcnVPbFFrT0kxeWZXYkFUTGdYOE9seFREWmRycm55OFJfZXFSRUgyN1ZudjBQeFlaZkRhNmh3OUJEU0RHeVZGTFR2YnE3ZVg5T2xIRUFGSU16?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-12-07 (fundsforNGOs - Grants and Resources for Sustainability) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-12-07",
+   "score": 7,
+   "first_seen": "2026-12-16"
   },
   {
    "id": "eu-HORIZON-MISS-2027-03-OCEAN-05",
@@ -1834,6 +1849,36 @@
    "published": "2026-12-14",
    "score": 3,
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "gn-a491d96dd3d6",
+   "title": "NOAA Approves Pacific Insular Area Marine Conservation Plans for Sustainable Fisheries Fund Projects",
+   "funder": "CASRAI",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbDd3SGVEOWU2cTVkbTlRY1BuTEtuWllxM05vT1FEVlV6dVlpOFdZTlNtR21lMjdaWWVxNUZmN2xkMlNYYlZ1UUhBWFlRa05qcS1DVjZKRXNnelRfZ21ybnlwWVo3OUdDWW1ZdFdVbk5sLXE4bTFfNE9nWjZ5THpxLWN3XzBXd0R0WnQtQ01qdDZpNEFWUks4UHI1MlFJcWNxS1RhSQ?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-11-28 (CASRAI) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-11-28",
+   "score": 3,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "gn-2a2dcb7ca70b",
+   "title": "Opportunities for Africans: Global Jobs, Fully Funded Scholarships, Fellowships, Internships and Grants",
+   "funder": "The Voice of Africa",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR1hWQlJ0aTRBb3NMVFdKZjBFSGxhS1dNZHhRSW5DNU5jZGVJS3c3Ul9Pd3JDdzMwdnNhSkI1OV85dDctYmstREpVV00yMTdKVlpHWGZfdnpBbWlweW53QnY5bXNsR0dscmpkd1VxODQtaFdRWHhPMmJrOUNHbFRHcVptTlg5Y0ZtYkhZdjhNb0wwdXhMRnRNZVA1LTc5MEstbUxlbnI5TnM1YmZfYTAyYTRVV1M1dkNrWHpVNnV6ZmFKZlh5bXZkSkhtMEFwSHBmQUIxajRDYw?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-12-15 (The Voice of Africa) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-12-15",
+   "score": 3,
+   "first_seen": "2026-12-16"
   }
  ]
 }
