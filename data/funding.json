@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:58:27Z",
+ "updated": "2026-12-18T12:39:29Z",
  "items": [
   {
    "id": "fn-957459caabb0",
@@ -85,20 +85,6 @@
    "eligibility": "",
    "score": 9,
    "first_seen": "2026-12-16"
-  },
-  {
-   "id": "fn-b19f6218f253",
-   "title": "Open Call: Humboldt Residency Programme",
-   "funder": "",
-   "source": "fundsforNGOs",
-   "url": "https://www2.fundsforngos.org/individuals/humboldt-residency-programme-2027-call-for-applications-on-oceanic-horizons/",
-   "region": "International",
-   "amount": "",
-   "deadline": "2026-12-14",
-   "summary": "The Humboldt Residency Programme 2027 invites diverse professionals to collaborate on the annual theme, \"Oceanic Horizons: The Future of Our Blue Planet.\" Hosted by the Alexander von Humboldt Foundation, this programme supports transdisciplinary exploration and public communication of ocean-related challenges and solutions. Applications are due by 14 December 2026. The post Open Call: Humboldt Res",
-   "eligibility": "",
-   "score": 8,
-   "first_seen": "2026-11-17"
   },
   {
    "id": "fn-a341693141d5",
@@ -1603,9 +1589,9 @@
    "region": "",
    "amount": "$60,000",
    "deadline": null,
-   "summary": "Article du 2026-11-23 (Global South Opportunities) annonçant un appel ou un financement.",
+   "summary": "Article du 2026-11-11 (Global South Opportunities) annonçant un appel ou un financement.",
    "eligibility": "",
-   "published": "2026-11-23",
+   "published": "2026-11-11",
    "score": 3,
    "first_seen": "2026-11-17"
   },
