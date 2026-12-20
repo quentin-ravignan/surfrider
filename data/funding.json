@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:59:28Z",
+ "updated": "2026-12-20T12:08:45Z",
  "items": [
   {
    "id": "fn-957459caabb0",
@@ -1879,6 +1879,21 @@
    "published": "2026-12-15",
    "score": 3,
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "gn-df55cf467ecd",
+   "title": "Call for Applications: Microsoft AI Economy Institute Research Grants (Up to $75,000 in Grants)",
+   "funder": "MSME Africa",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSlVzb3NIdzVRdFMzQ1l3SHBLcjBfUHlIRnR6ZW9aR2ZULXZnelY0dWNteW5aT01qc1lRUGtKWlZQN2VRdmYzSDhQRUU4czJwWTFPcGNrZTlJWG9MVDk2alpzbGFYNk5nc0ZCc2hmOGsxTUhQQ2Y3blpjVEQyU2VXVHhtT3lMOS1ud21fTFE3Smlld1FMOWdMZ1Y5Z0UwejAxQ21CZEF5QzBzTWFTYVFSdTNVZ3pVSW9OVmlYMA?oc=5",
+   "region": "",
+   "amount": "$75,000",
+   "deadline": null,
+   "summary": "Article du 2026-11-07 (MSME Africa) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-11-07",
+   "score": 3,
+   "first_seen": "2026-12-20"
   }
  ]
 }
