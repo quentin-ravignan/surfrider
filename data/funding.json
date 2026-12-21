@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:08:45Z",
+ "updated": "2026-12-21T15:07:48Z",
  "items": [
   {
    "id": "fn-957459caabb0",
@@ -229,6 +229,20 @@
    "published": "2026-11-07",
    "score": 8,
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "fn-dac6e4d325c5",
+   "title": "Apply now for Strengthening Migrant Workers’ Collective Voice and Protection of Labour Rights (Thailand)",
+   "funder": "",
+   "source": "fundsforNGOs",
+   "url": "https://www2.fundsforngos.org/fellowships/apply-now-for-strengthening-migrant-workers-collective-voice-and-protection-of-labour-rights-thailand/",
+   "region": "Thailand",
+   "amount": "",
+   "deadline": "2026-12-28",
+   "summary": "The International Labour Organization (ILO) invites eligible organizations to express their interest in implementing activities designed to empower migrant workers in Thailand, particularly in the fishing and seafood processing sectors. This initiative, part of the Ship to Shore Rights South-East Asia (S2SR SEA) program, aims to enhance worker rights and access to remedies. The deadline for submis",
+   "eligibility": "",
+   "score": 7,
+   "first_seen": "2026-12-21"
   },
   {
    "id": "fn-74c0b7200c5b",
@@ -1009,6 +1023,21 @@
    "first_seen": "2026-12-07"
   },
   {
+   "id": "gn-6ec979c71fb7",
+   "title": "Marine Conservation Projects Struggle for Funding, COP31 Panelists Warn",
+   "funder": "The Energy Mix",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR2JRczNmVXZVT3duRTdSSFBnSVdLRmtQaGdIc1BWMHAwcXJWcWZHRHBocEdvVTNpLXJ4RS0wX214ZnVab0FaWElkbUxtUGN6SXVDS2dnZWVRcDRYazM2ZGQ3YkFCd2djMmlKRUpSWEp1TXlUZU9SUnU0Sy1kZWlIQnU1TEVQSk14N0ZfTUNtLTgwTmdoeVM5X1FHZFE0aTQ0TVE?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-11-23 (The Energy Mix) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-11-23",
+   "score": 5,
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "eu-EMFAF-2027-PIA-ScientificAdviceFisheries",
    "title": "Improving scientific knowledge to strengthen the science-basis of management decisions under the CFP",
    "funder": "Commission européenne",
@@ -1438,6 +1467,21 @@
    "published": "2026-12-11",
    "score": 4,
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "gn-c301755d3b11",
+   "title": "Global biodiversity summit ends with shortfall of funding for Africa, despite 30×30 push",
+   "funder": "Mongabay",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOGstc1BiYmFNc09pMlVscTBJWjQ3ZzJ3UTNnVFJINy1rZEpwTlBmUWw1aUVoeF83QjFtMnZScS11dGFUZzhFRFFHRFczNUxQSFJHSzZKaDR5dzBxaDZqdXM5a3hUNEtXY3kyN1ZCTVpVMVdXVU5VaktLYkRWWURDeVdvQ1RhcURxNUw0bW1fSER4R2tkMHZDYmdIRU1Pb3FTRVBTRzQzM2c0UmZnUHhyWDQtYjc5VGFrOTlMd3Rwb3VpOWg5M1hz?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-11-03 (Mongabay) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-11-03",
+   "score": 4,
+   "first_seen": "2026-12-21"
   },
   {
    "id": "gg-364301",
