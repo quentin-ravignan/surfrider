@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:57:09Z",
+ "updated": "2026-12-23T13:43:22Z",
  "items": [
   {
    "id": "fn-957459caabb0",
@@ -553,6 +553,20 @@
    "published": "2026-10-20",
    "score": 6,
    "first_seen": "2026-12-13"
+  },
+  {
+   "id": "fn-8d9747edb063",
+   "title": "Call for Proposals: Policy Review and Gap Analysis for Integrated Aquaculture–Horticulture and Small-Scale Fisheries (Namibia)",
+   "funder": "",
+   "source": "fundsforNGOs",
+   "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-policy-review-and-gap-analysis-for-integrated-aquaculture-horticulture-and-small-scale-fisheries-namibia/",
+   "region": "Namibia",
+   "amount": "",
+   "deadline": null,
+   "summary": "The NamiGreen programme invites qualified consulting firms and consortia to conduct a policy review and gap analysis covering integrated aquaculture–horticulture systems, aquaculture, and small-scale fisheries in Namibia. The six-month consultancy will identify policy and institutional gaps, support selected reforms, and produce a prioritized, costed roadmap for strengthening climate-resilient and",
+   "eligibility": "",
+   "score": 6,
+   "first_seen": "2026-12-23"
   },
   {
    "id": "eu-HORIZON-MISS-2024-OCEAN-IBA",
