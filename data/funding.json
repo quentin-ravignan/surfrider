@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:14:14Z",
+ "updated": "2026-12-28T16:31:29Z",
  "items": [
   {
    "id": "fn-957459caabb0",
@@ -553,6 +553,21 @@
    "eligibility": "",
    "score": 6,
    "first_seen": "2026-12-23"
+  },
+  {
+   "id": "gn-1871365c8178",
+   "title": "Six Student Teams Win $5,000 Grants For Marine Pollution Innovations",
+   "funder": "LEADERSHIP Newspapers",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWEJScE5zRG9vV0Joa3NTamlSa3lXY19nZEJiejhIQmdXc3Y5clZveFZzOHZ6Z1pYdEs1bm9ILWloRWlVaVdlemc2SDJLRFBOM2pZWHRIYkNEMGlTMzBmcDlwOG0wb01CMFdhNmZqdlItV1h4R0pXMVE5ZFUtNGxnR2hDUkkwbDVxQXg3N2FidGhmV0k?oc=5",
+   "region": "",
+   "amount": "$5,000",
+   "deadline": null,
+   "summary": "Article du 2026-12-24 (LEADERSHIP Newspapers) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-12-24",
+   "score": 6,
+   "first_seen": "2026-12-28"
   },
   {
    "id": "eu-HORIZON-MISS-2024-OCEAN-IBA",
