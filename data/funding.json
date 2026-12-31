@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:15:53Z",
+ "updated": "2026-12-31T14:28:51Z",
  "items": [
   {
    "id": "fn-957459caabb0",
@@ -420,6 +420,20 @@
    "published": "2026-12-29",
    "score": 7,
    "first_seen": "2026-12-29"
+  },
+  {
+   "id": "fn-072c7fe374a5",
+   "title": "Applications Open for Arête Frontier Research Grants",
+   "funder": "",
+   "source": "fundsforNGOs",
+   "url": "https://www2.fundsforngos.org/fellowships/applications-open-for-arete-frontier-research-grants/",
+   "region": "International",
+   "amount": "$100,000",
+   "deadline": null,
+   "summary": "The Arête Glacier Initiative is offering the Arête Frontier Grants to support innovative research projects that aim to understand and mitigate the risks of catastrophic sea-level rise due to ice-sheet instability. Applicants can request funding up to $100,000 for projects lasting up to two years. The next pre-application deadline is 31 March 2027. The post Applications Open for Arête Frontier Rese",
+   "eligibility": "",
+   "score": 7,
+   "first_seen": "2026-12-31"
   },
   {
    "id": "eu-HORIZON-MISS-2027-03-OCEAN-05",
@@ -1113,6 +1127,21 @@
    "first_seen": "2026-12-26"
   },
   {
+   "id": "gn-d35a307b9c88",
+   "title": "Call for 30×30 Southeast Asia Ocean Fund",
+   "funder": "fundsforNGOs",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTGZiQ2Jjd1JaV0c4MGw5Sk5UNFVXV2trVkU4Sjhpel9xdVE2ejI0NEFZZWg3OC1hVGR4YVRBUmlCTGsxN3huOXVKLVRXd2ZIcVE3Ql82VzMwT3pGeGNmNDNYMzZHd1BlQmwxZmRNWjgyMmZaNTByU0xqQ3E3SDVQNVBIeWlWbm54R0gxVGhlREROSkdkYjB1a2Z3a9IBoAFBVV95cUxOMW1sVkFyNHEyYzljMnJHd3FVVEdhRmNscjlGcEMxT0lxMEpOa2F0UHdTRDlrMkpPMTY4N19GeVVESUVsUVQzc2J6V2REN25ubXZuRG5Za1RLMXJvcFI5T3BtZk91TmRpMkNiMldlMkJta05PLUwteVBCbGt5VTBwcDJUblZPOVNFTl9HdzNlU3lTaEkxVUVNZ2dDZ2N5bWZZ?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-12-30 (fundsforNGOs) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-12-30",
+   "score": 5,
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "eu-EMFAF-2027-PIA-ScientificAdviceFisheries",
    "title": "Improving scientific knowledge to strengthen the science-basis of management decisions under the CFP",
    "funder": "Commission européenne",
@@ -1632,6 +1661,20 @@
    "published": "2026-12-29",
    "score": 4,
    "first_seen": "2026-12-30"
+  },
+  {
+   "id": "fn-c6a9eab01d32",
+   "title": "Apply for SELCO Foundation Champion Program for Animal Husbandry and Fishery (India)",
+   "funder": "",
+   "source": "fundsforNGOs",
+   "url": "https://www2.fundsforngos.org/fellowships/apply-for-selco-foundation-champion-program-for-animal-husbandry-and-fishery-india/",
+   "region": "India",
+   "amount": "",
+   "deadline": null,
+   "summary": "SELCO Foundation invites applications for its Champion Program, supporting farmers, livestock rearers, fishers and innovators who have developed practical solutions to challenges in animal husbandry and fishery-based livelihoods. The program provides opportunities for knowledge-sharing, technical collaboration, innovation documentation and replication of effective livelihood solutions across India",
+   "eligibility": "",
+   "score": 4,
+   "first_seen": "2026-12-31"
   },
   {
    "id": "gg-364301",
