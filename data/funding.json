@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:55:11Z",
+ "updated": "2027-01-02T13:38:16Z",
  "items": [
   {
    "id": "fn-957459caabb0",
@@ -401,9 +401,9 @@
    "region": "",
    "amount": "",
    "deadline": null,
-   "summary": "Article du 2026-12-29 (fundsforNGOs) annonçant un appel ou un financement.",
+   "summary": "Article du 2027-01-01 (fundsforNGOs) annonçant un appel ou un financement.",
    "eligibility": "",
-   "published": "2026-12-29",
+   "published": "2027-01-01",
    "score": 7,
    "first_seen": "2026-12-29"
   },
@@ -613,6 +613,21 @@
    "published": "2026-12-24",
    "score": 6,
    "first_seen": "2026-12-28"
+  },
+  {
+   "id": "gn-0eaa9b1bc475",
+   "title": "Grants Available for Coastal and Marine Conservation (Belize)",
+   "funder": "fundsforNGOs",
+   "source": "Google Actualités",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFpMd01XYXhqbTdUZnA5WWRNM2Jla2g1Q2xhczdPQUxIenAtNFRDRlRXM2d4ZTY1NkxxMHFiYjlfM1FfdWVXYkhXN3lEUHBtQzBpaUprYkNNUzRqWmtJUjAwc3diaDlZV0I3UE5JTGEyR21BVXFORGxQRjVxWTgwQ0R1RnpkS3lBNm9LUmxQeXVZT3Nycnd3VEFsNnY0S2ktQUNiRWsxQ3gxbm81eS1majUweGvSAboBQVVfeXFMTkhoY1dnNjlodFk1VnRiZUpEOGFzWjVvT1NSVnNCYndEUDR6bkZKTVc5SlAzUkREN0R1dXNJU0J4bWFkRVpwanJ2dEQ5SFhRZHRzZ1k0VlBfTVAtVy04YzNPeVV6Ry1qQTF3N1V2Z0ZTQUtweFJvMlFzd05ZVzZoU1pWVHRvOFhOVE5HLTFKZ1VRWmZsZzE3UHNmcnFMaGdwQzNIWnB3ZmJXVE1YZWJyVGxRekRrV2hlNU1R?oc=5",
+   "region": "",
+   "amount": "",
+   "deadline": null,
+   "summary": "Article du 2026-11-13 (fundsforNGOs) annonçant un appel ou un financement.",
+   "eligibility": "",
+   "published": "2026-11-13",
+   "score": 6,
+   "first_seen": "2027-01-02"
   },
   {
    "id": "eu-HORIZON-MISS-2024-OCEAN-IBA",
